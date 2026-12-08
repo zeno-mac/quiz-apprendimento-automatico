@@ -1416,7 +1416,7 @@
   },
   {
     "numero_domanda": "29",
-    "domanda": "Selezionare al sentenza ERRATA relativa alle Transposed Convolutions",
+    "domanda": "Selezionare la sentenza ERRATA relativa alle Transposed Convolutions",
     "risposte_possibili": [
       "Possono essere interpretate come convoluzioni normali con stride sub-unitario",
       "Sono prevalentemente utilizzate in architetture per Image-to-Image processing, come autoencoders o U-Nets",
@@ -1637,7 +1637,7 @@
   {
     "data_esame": "2023-02-12",
     "numero_domanda": "9",
-    "domanda": "Risposta corretta Selezionare la sentenza ERRATA relativa al learning rate Punteggio ottenuto 1,00 su 1,00",
+    "domanda": "Selezionare la sentenza ERRATA relativa al learning rate",
     "risposte_possibili": [
       "E' una metrica che misura la capacità di apprendimento del modello",
       "Un learning rate alto tipicamente velocizza il training ma potrebbe saltare sopra al minimo",
@@ -1680,7 +1680,7 @@
   {
     "data_esame": "2023-02-12",
     "numero_domanda": "11",
-    "domanda": "Risposta corretta Selezionare la sentenza corretta riguardo alla regressione logistica Punteggio ottenuto 1,00 su 1,00",
+    "domanda": "Selezionare la sentenza corretta riguardo alla regressione logistica",
     "risposte_possibili": [
       "I parametri del modello sono tipicamente calcolati mediante discesa del gradiente",
       "La predizione non dipende dal bilanciamento dei dati di training rispetto alle classi",
@@ -1765,7 +1765,7 @@
   {
     "data_esame": "2023-02-12",
     "numero_domanda": "15",
-    "domanda": "Risposta corretta Selezionare la sentenza ERRATA relativa alla regressione lineare Punteggio ottenuto 1,00 su 1,00",
+    "domanda": "Selezionare la sentenza ERRATA relativa alla regressione lineare",
     "risposte_possibili": [
       "Cerca di determinare un iperpiano di separazione tra due categorie di dati",
       "Il problema di ottimizzazione ammette una soluzione in forma chiusa",
@@ -1941,11 +1941,11 @@
     "risposte_possibili": [
       "E' frequentemente utilizzata come misura di similutide tra bounding boxes",
       "Restituisce un valore nel range [0,1]",
-      "Non è una funzione summetrica dei suoi input",
+      "Non è una funzione simmetrica dei suoi input",
       "E' una metrica principalmente utilizzata nel campo della Object Detection"
     ],
     "risposte_corrette": [
-      "Non è una funzione summetrica dei suoi input"
+      "Non è una funzione simmetrica dei suoi input"
     ],
     "origine": "moodle_testuale",
     "revisione": "automatica",
@@ -1958,7 +1958,7 @@
   {
     "data_esame": "2023-02-12",
     "numero_domanda": "24",
-    "domanda": "Risposta corretta Selezionare la sentenza errata relativa ai transformes. Punteggio ottenuto 1,00 su 1,00",
+    "domanda": "Selezionare la sentenza errata relativa ai transformes.",
     "risposte_possibili": [
       "Hanno una tipica struttura encoder-decoder, ognuno formato da uno stack di sotto-componenti modulari",
       "Sono alla base delle reti della famiglia BERT e GPT",
@@ -3207,7 +3207,7 @@
   {
     "data_esame": "2024-01-18",
     "numero_domanda": "26",
-    "domanda": "Selezionare al sentenza ERRATA relativa alle Transposed Convolutions",
+    "domanda": "Selezionare la sentenza ERRATA relativa alle Transposed Convolutions",
     "risposte_possibili": [
       "Possono essere interpretate come convoluzioni normali con stride sub-unitario",
       "Sono prevalentemente utilizzate in architetture per Image-to-Image processing, come autoencoders o U-Nets",
@@ -4523,7 +4523,7 @@
   {
     "data_esame": "2025-01-20",
     "numero_domanda": "25",
-    "domanda": "Selezione al sentenza corretta relativa alle Transposed Convolutions",
+    "domanda": "Selezione la sentenza corretta relativa alle Transposed Convolutions",
     "risposte_possibili": [
       "Sono prevalentemente utilizzate in architetture per classificazione di immagini",
       "Sono essenzialmente equivalenti alla applicazione di un livello di downsampling seguito da una convoluzione normale",
